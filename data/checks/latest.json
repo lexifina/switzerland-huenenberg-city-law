@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T08:35:11Z",
+ "generated": "2026-11-29T06:59:04Z",
  "latest": {
   "lexwork-huenenberg-city|switzerland/zug/huenenberg/acts": {
-   "attempt": 3,
+   "attempt": 1,
    "audit": {
     "examples": [],
     "match_neither": 0,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 7,
+    "checked": 8,
     "current": 49,
     "gone": 0,
     "held": 49,
@@ -23,26 +23,26 @@
     "repo": 49,
     "source_in_scope": 49
    },
-   "check_id": "ch-lexwork-huenenberg-city-20261128T082848Z",
+   "check_id": "ch-lexwork-huenenberg-city-20261129T065236Z",
    "commits": null,
    "corpus": "switzerland/zug/huenenberg/acts",
    "error": null,
-   "finished": "2026-11-28T08:29:11Z",
+   "finished": "2026-11-29T06:52:58Z",
    "flags": [
     {
-     "detail": "1 of 12 texts differ from the source",
+     "detail": "1 of 10 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 1,
-   "note": "huenenberg.tlex.ch: index of 63 acts (63 in force); held 49; 0 in force and in scope not held yet, 13 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 7 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "huenenberg.tlex.ch: index of 63 acts (63 in force); held 49; 0 in force and in scope not held yet, 13 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 8 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 20,
+   "requests": 17,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "63 entries, 63 in force (huenenberg.tlex.ch)",
    "source": "lexwork-huenenberg-city",
-   "started": "2026-11-28T08:28:48Z",
+   "started": "2026-11-29T06:52:36Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -70,12 +70,12 @@
      "6.6-1.1 (6-6-1-1): 2026-01-01"
     ],
     "held": 49,
-    "method": "each act compared this check (7 of 49: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from huenenberg.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (8 of 49: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from huenenberg.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 7,
-    "versions_checked": 12,
+    "swept": 8,
+    "versions_checked": 10,
     "versions_differ": 1
    }
   }
