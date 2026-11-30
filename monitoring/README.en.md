@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Huenenberg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-29 06:52 UTC, Huenenberg: systematic collection (huenenberg.tlex.ch): 17 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-11-30 06:59 UTC, Huenenberg: systematic collection (huenenberg.tlex.ch): 22 addresses read; 0 added, 0 changed, 0 removed; no change; 3 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Huenenberg: systematic collection (huenenberg.tlex.ch)](https://huenenberg.tlex.ch/) | `<act>/` | daily | 2026-11-29 06:52 UTC | no change | watched |
+| [Huenenberg: systematic collection (huenenberg.tlex.ch)](https://huenenberg.tlex.ch/) | `<act>/` | daily | 2026-11-30 06:59 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-30 06:58](checks/2026-11.md#ch-lexwork-huenenberg-city-20261130t065838z) | lexwork-huenenberg-city | 22 | 0 | 0 | 0 | 3 (0) | no change `verify-differ` | — |
 | [2026-11-29 06:52](checks/2026-11.md#ch-lexwork-huenenberg-city-20261129t065236z) | lexwork-huenenberg-city | 17 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-11-28 08:28](checks/2026-11.md#ch-lexwork-huenenberg-city-20261128t082848z) | lexwork-huenenberg-city | 20 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-11-28 07:10](checks/2026-11.md#ch-lexwork-huenenberg-city-20261128t071019z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
