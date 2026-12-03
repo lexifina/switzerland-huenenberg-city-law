@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:35:39Z",
+ "generated": "2026-12-03T06:25:31Z",
  "latest": {
   "lexwork-huenenberg-city|switzerland/zug/huenenberg/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 49,
     "source_in_scope": 49
    },
-   "check_id": "ch-lexwork-huenenberg-city-20261202T062954Z",
+   "check_id": "ch-lexwork-huenenberg-city-20261203T061947Z",
    "commits": null,
    "corpus": "switzerland/zug/huenenberg/acts",
    "error": null,
-   "finished": "2026-12-02T06:30:16Z",
+   "finished": "2026-12-03T06:20:10Z",
    "flags": [
     {
-     "detail": "2 of 23 texts differ from the source",
+     "detail": "2 of 17 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 2,
+   "gap": 1,
    "note": "huenenberg.tlex.ch: index of 63 acts (63 in force); held 49; 0 in force and in scope not held yet, 13 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 9 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "63 entries, 63 in force (huenenberg.tlex.ch)",
    "source": "lexwork-huenenberg-city",
-   "started": "2026-12-02T06:29:54Z",
+   "started": "2026-12-03T06:19:47Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -76,7 +76,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 9,
-    "versions_checked": 23,
+    "versions_checked": 17,
     "versions_differ": 2
    }
   }
