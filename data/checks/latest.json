@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:25:31Z",
+ "generated": "2026-12-04T06:29:48Z",
  "latest": {
   "lexwork-huenenberg-city|switzerland/zug/huenenberg/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 49,
     "source_in_scope": 49
    },
-   "check_id": "ch-lexwork-huenenberg-city-20261203T061947Z",
+   "check_id": "ch-lexwork-huenenberg-city-20261204T062340Z",
    "commits": null,
    "corpus": "switzerland/zug/huenenberg/acts",
    "error": null,
-   "finished": "2026-12-03T06:20:10Z",
+   "finished": "2026-12-04T06:24:02Z",
    "flags": [
     {
-     "detail": "2 of 17 texts differ from the source",
+     "detail": "2 of 15 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "63 entries, 63 in force (huenenberg.tlex.ch)",
    "source": "lexwork-huenenberg-city",
-   "started": "2026-12-03T06:19:47Z",
+   "started": "2026-12-04T06:23:40Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -76,7 +76,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 9,
-    "versions_checked": 17,
+    "versions_checked": 15,
     "versions_differ": 2
    }
   }
