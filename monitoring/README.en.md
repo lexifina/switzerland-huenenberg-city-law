@@ -6,18 +6,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Huenenberg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:49 UTC, Huenenberg: systematic collection (huenenberg.tlex.ch): 17 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-11 15:07 UTC, Huenenberg: systematic collection (huenenberg.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Huenenberg: systematic collection (huenenberg.tlex.ch)](https://huenenberg.tlex.ch/) | `<act>/` | daily | 2026-12-10 00:49 UTC | no change | watched |
+| [Huenenberg: systematic collection (huenenberg.tlex.ch)](https://huenenberg.tlex.ch/) | `<act>/` | daily | 2026-12-10 00:49 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t150707z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t140725z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t130733z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:08](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t120816z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:22](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t112211z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t100714z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t090714z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t052957z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:49](checks/2026-12.md#ch-lexwork-huenenberg-city-20261210t004933z) | lexwork-huenenberg-city | 17 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-12-09 16:18](checks/2026-12.md#ch-lexwork-huenenberg-city-20261209t161820z) | lexwork-huenenberg-city | 17 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` | — |
 | [2026-12-08 06:26](checks/2026-12.md#ch-lexwork-huenenberg-city-20261208t062652z) | lexwork-huenenberg-city | 17 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
