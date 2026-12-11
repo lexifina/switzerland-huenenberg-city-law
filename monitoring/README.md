@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Huenenberg: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:49 UTC, Huenenberg: Systematische Sammlung (huenenberg.tlex.ch): 17 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 1 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-11 15:07 UTC, Huenenberg: Systematische Sammlung (huenenberg.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Huenenberg: Systematische Sammlung (huenenberg.tlex.ch)](https://huenenberg.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:49 UTC | keine Änderung | beobachtet |
+| [Huenenberg: Systematische Sammlung (huenenberg.tlex.ch)](https://huenenberg.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:49 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t150707z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t140725z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t130733z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:08](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t120816z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:22](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t112211z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t100714z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t090714z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-huenenberg-city-20261211t052957z) | lexwork-huenenberg-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:49](checks/2026-12.md#ch-lexwork-huenenberg-city-20261210t004933z) | lexwork-huenenberg-city | 17 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-09 16:18](checks/2026-12.md#ch-lexwork-huenenberg-city-20261209t161820z) | lexwork-huenenberg-city | 17 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 06:26](checks/2026-12.md#ch-lexwork-huenenberg-city-20261208t062652z) | lexwork-huenenberg-city | 17 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
