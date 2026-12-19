@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T23:41:57Z",
+ "generated": "2026-12-19T15:09:47Z",
  "latest": {
   "lexwork-huenenberg-city|switzerland/zug/huenenberg/acts": {
-   "attempt": 5,
+   "attempt": 7,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-huenenberg-city-20261218T233958Z",
+   "check_id": "ch-lexwork-huenenberg-city-20261219T150737Z",
    "commits": null,
    "corpus": "switzerland/zug/huenenberg/acts",
    "error": "RuntimeError: switzerland-huenenberg-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-18T23:39:59Z",
+   "finished": "2026-12-19T15:07:39Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-huenenberg-city",
-   "started": "2026-12-18T23:39:58Z",
+   "started": "2026-12-19T15:07:37Z",
    "unexplained": 0,
    "verify": null
   }
